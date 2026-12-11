@@ -12,10 +12,10 @@
 
 ### 🧠 About Me
 
-- 🔭 Currently working on **AOSP & Embedded Projects**
-- 🌱 Learning **AI Agents, AOSP, MCP**
+- 🔭 Currently working on **Agentic AI & Edge AI Projects**
+- 🌱 Learning **AI Agents, Edge AI, MCP**
 - 🤝 Looking to collaborate on **Embedded Systems, AI & IoT**
-- 💬 Ask me about **Embedded Linux, BareMetal, IoT, AI, AOSP**
+- 💬 Ask me about **Embedded Linux, BareMetal, IoT, AI**
 - 👨‍💻 All of my projects are available at [omarsameh-portfolio](https://omarsameh-portfolio-yitvc.kinsta.page/)
 - 📬 Reach me at **omarsamehmahmoud@gmail.com** | 📱 **+201103073129**
 - ⚡ Fun fact: *The term “bug” originated when a real moth caused a computer malfunction in 1947!*
